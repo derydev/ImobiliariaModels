@@ -1,0 +1,52 @@
+:root {
+  /* Palette — Obsidian, Travertine, Raw Linen & Natural Stone */
+  --bg-ivory: #f6f2eb;
+  --bg-travertine: #ece5d9;
+  --bg-stone: #dfd6c7;
+  --bg-obsidian: #0f0e0d;
+  --bg-charcoal: #181614;
+  --bg-umber: #24211d;
+
+  --ink-primary: #141210;
+  --ink-secondary: #4a443d;
+  --ink-muted: #786f64;
+  --ink-light: #f6f2eb;
+  --ink-light-muted: rgba(246, 242, 235, 0.64);
+
+  --accent-bronze: #8c7760;
+  --accent-sand: #c6b6a2;
+
+  --hairline-dark: rgba(20, 18, 16, 0.14);
+  --hairline-light: rgba(246, 242, 235, 0.15);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.72rem;
+  --text-sm: 0.84rem;
+  --text-base: 1rem;
+  --text-md: 1.15rem;
+  --text-lg: clamp(1.35rem, 1.8vw, 1.75rem);
+  --text-xl: clamp(2rem, 3.2vw, 3.25rem);
+  --text-2xl: clamp(2.6rem, 4.8vw, 4.75rem);
+  --text-hero: clamp(3.3rem, 7.6vw, 7.4rem);
+
+  /* Layout & Spacing */
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --container-max: 1680px;
+  --section-py: clamp(5rem, 9vw, 9.5rem);
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-preloader: 100;
+}
